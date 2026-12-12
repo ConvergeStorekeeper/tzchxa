@@ -1,0 +1,8 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+build/
+results.json
+.DS_Store
+src/.DS_Store 
+tests/.DS_Store
+benchmarks/.DS_Store
+benchmarks/all/.DS_Store
